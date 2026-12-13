@@ -9,3 +9,12 @@ class AdvancedTests(unittest.TestCase):
         result,kept,removed=merge_clean([b.getvalue(),b.getvalue()])
         self.assertEqual((kept,removed),(1,3))
         self.assertEqual(list(load_workbook(BytesIO(result)).active.values),[("Name",),("A",)])
+
+    def test_mismatched_headers(self):
+        inputs=[]
+        for header in ("Name","Other"):
+            w=Workbook(); w.active.append([header]); b=BytesIO(); w.save(b); inputs.append(b.getvalue())
+        with self.assertRaises(ValueError): merge_clean(inputs)
+    def test_empty_inputs(self):
+        result,kept,removed=merge_clean([])
+        self.assertEqual((kept,removed),(0,0))
