@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="t d">
+<title id="t">Workbook Merge Studio</title><desc id="d">A dark green and navy banner with overlapping spreadsheet grids.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#101b2d"/><stop offset="1" stop-color="#143c32"/></linearGradient><pattern id="grid" width="31" height="23" patternUnits="userSpaceOnUse"><path d="M31 0H0V23" fill="none" stroke="#86efac" stroke-opacity=".38"/></pattern></defs>
+<rect x="1" y="1" width="958" height="258" rx="22" fill="url(#bg)" stroke="#285749"/>
+<g font-family="system-ui,sans-serif"><text x="52" y="62" fill="#bbf7d0" font-size="18" font-weight="700" letter-spacing="3">AUTOMATION LAB / EXCEL TOOLKIT</text><text x="49" y="136" fill="#f8fafc" font-size="50" font-weight="800" letter-spacing="-2">Workbook Merge Studio</text><text x="52" y="183" fill="#dbece3" font-size="22">Clean rows. Combine sheets. Export one workbook.</text></g>
+<g fill="#225146" stroke="#75d99e"><rect x="735" y="49" width="153" height="125" rx="12"/><rect x="706" y="80" width="153" height="125" rx="12"/><rect x="682" y="111" width="153" height="108" rx="12"/></g><rect x="696" y="139" width="124" height="69" fill="url(#grid)"/><rect x="697" y="130" width="124" height="10" rx="3" fill="#86efac"/><rect x="727" y="163" width="30" height="22" fill="#86efac" opacity=".4"/>
+</svg>
