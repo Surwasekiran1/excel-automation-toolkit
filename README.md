@@ -1,24 +1,24 @@
-# excel-automation-toolkit
+# excel-automation-toolkit — Version 2
 
-Clean XLSX sheets by trimming text and removing empty and duplicate rows. Exports values only; formulas and formatting are not preserved.
+Upload multiple XLSX files, combine their first worksheets with matching headers, remove duplicate and blank rows, and download a cleaned workbook. Values only; no formula or formatting preservation.
 
-## Getting started
+## Run locally
 
-Requires Python 3.10+.
-Install dependencies: `python -m pip install -r requirements.txt`.
+Python 3.10+ required.
 
 ```sh
-python toolkit.py input.xlsx cleaned.xlsx
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
-## Tests
+## Testing
 
 `python -m unittest -v`
 
+## Free deployment option
+
+Use Streamlit Community Cloud (subject to its limits), connect this public repository and select main / app.py. Do not upload confidential data to public deployments. Never commit API keys.
+
 ## Contributing
 
-Open an issue describing the problem or submit a pull request with tests. Use synthetic data only.
-
-## Status
-
-Initial implementation; feedback welcome.
+Submit issues and pull requests with reproducible examples and tests.
