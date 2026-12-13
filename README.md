@@ -1,24 +1,24 @@
 # excel-automation-toolkit — Version 2
 
-Upload multiple XLSX files, combine their first worksheets with matching headers, remove duplicate and blank rows, and download a cleaned workbook. Values only; no formula or formatting preservation.
+Merge first worksheets with matching headers, remove duplicates and blank rows, export XLSX. Values only; formulas and formatting are not retained.
 
 ## Run locally
 
-Python 3.10+ required.
+Python 3.10+.
 
 ```sh
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-## Testing
+## Tests
 
-`python -m unittest -v`
+Run `python -m unittest -v`.
 
-## Free deployment option
+## Deployment
 
-Use Streamlit Community Cloud (subject to its limits), connect this public repository and select main / app.py. Do not upload confidential data to public deployments. Never commit API keys.
+Use Streamlit Community Cloud, select this repository, main branch and app.py. Free hosting is subject to limits. Do not upload confidential data or commit API keys.
 
 ## Contributing
 
-Submit issues and pull requests with reproducible examples and tests.
+Open issues with synthetic reproducible examples and submit tests with changes.
